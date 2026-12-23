@@ -1,5 +1,5 @@
 package com.quadrilive.app;
-import android.app.*; import android.os.*; import android.content.*; import android.net.Uri; import android.view.*; import android.widget.*; import android.text.InputType; import java.io.*; import java.util.*;
+import android.app.*; import android.os.Bundle; import android.content.*; import android.net.Uri; import android.view.*; import android.widget.*; import android.text.InputType; import java.io.*; import java.util.*;
 public class MainActivity extends Activity {
  VideoView preview; EditText key; TextView status; Button start,stop,pick; volatile Process process; volatile boolean stopping; File video; boolean busy; final int PICK=42;
  void say(String s){runOnUiThread(()->status.setText(s));}
