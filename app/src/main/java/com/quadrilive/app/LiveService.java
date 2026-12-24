@@ -1,5 +1,5 @@
 package com.quadrilive.app;
-import android.app.*; import android.content.*; import android.os.*; import java.io.*; import java.util.*;
+import java.lang.Process; import android.app.*; import android.content.*; import android.os.*; import java.io.*; import java.util.*;
 public class LiveService extends Service {
  public static volatile boolean running=false; public static volatile String status="Selecione um vídeo"; private volatile boolean stopping; private volatile Process process; private PowerManager.WakeLock lock;
  public IBinder onBind(Intent i){return null;}
