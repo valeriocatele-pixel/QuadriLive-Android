@@ -1,2 +1,2 @@
 plugins { id 'com.android.application' }
-android { namespace 'com.quadrilive.app'; compileSdk 35; defaultConfig { applicationId 'com.quadrilive.app'; minSdk 26; targetSdk 32; versionCode 2; versionName '0.2' }; packaging { jniLibs { useLegacyPackaging = true } } }
+android { namespace 'com.quadrilive.app'; compileSdk 35; defaultConfig { applicationId 'com.quadrilive.app'; minSdk 26; targetSdk 32; versionCode 3; versionName '0.3' }; packaging { jniLibs { useLegacyPackaging = true } } }
