@@ -1,1 +1,20 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"><uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.FOREGROUND_SERVICE"/><uses-permission android:name="android.permission.WAKE_LOCK"/><uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/><application android:label="QuadriLive" android:theme="@android:style/Theme.Material.NoActionBar" android:extractNativeLibs="true" android:allowBackup="false"><activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity><service android:name=".LiveService" android:exported="false" android:foregroundServiceType="mediaPlayback"/></application></manifest>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+<uses-permission android:name="android.permission.WAKE_LOCK"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.RECORD_AUDIO"/>
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+<application android:label="QuadriLive Gamer" android:theme="@android:style/Theme.Material.NoActionBar" android:extractNativeLibs="true" android:allowBackup="false">
+<activity android:name="com.quadrilive.app.MainActivity" android:exported="true">
+<intent-filter>
+<action android:name="android.intent.action.MAIN"/>
+<category android:name="android.intent.category.LAUNCHER"/>
+</intent-filter>
+</activity>
+<service android:name="com.quadrilive.app.LiveService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+<activity android:name="com.quadrilive.app.GameActivity" android:screenOrientation="sensorLandscape" android:exported="false" android:launchMode="singleTop"/>
+<service android:name="com.quadrilive.app.GameService" android:exported="false" android:foregroundServiceType="mediaProjection"/>
+</application>
+</manifest>

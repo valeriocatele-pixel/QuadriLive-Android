@@ -45,6 +45,7 @@ public class LiveService extends Service {
             return START_NOT_STICKY;
         }
         if (running) return START_NOT_STICKY;
+        if (GameService.running) { stopSelf(); return START_NOT_STICKY; }
         String path = i.getStringExtra("path"), key = i.getStringExtra("key");
         if (path == null || key == null) {
             stopSelf();
@@ -208,3 +209,4 @@ public class LiveService extends Service {
         super.onDestroy();
     }
 }
+
